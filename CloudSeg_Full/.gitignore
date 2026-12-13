@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.pth
+*.safetensors
+work_dirs/
+weights/
+data/
+third_party/
+.DS_Store
